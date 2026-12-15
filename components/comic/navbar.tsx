@@ -8,6 +8,7 @@ import { useArena } from './arena-context'
 
 const NAV_LINKS = [
   { href: '/', label: 'RANKINGS' },
+  { href: '/arena', label: 'ARENA' },
   { href: '/prizes', label: 'PRIZES' },
   { href: '/intel', label: 'INTEL' },
 ] as const

@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { ArrowUpRight, Gift, Lock, Sparkles, Trophy } from 'lucide-react'
+import { PrizeWheel } from '@/components/sections/prize-wheel'
 
 interface PrizesVaultProps {
   compact?: boolean
@@ -99,26 +100,10 @@ export function PrizesVault({ compact = false }: PrizesVaultProps) {
             </div>
           </div>
 
-          {/* Oni Mask Relic in .comic-panel-inner */}
+          {/* Interactive Prize Wheel on /prizes */}
           {!compact && (
             <div className="lg:col-span-5">
-              <div className="comic-panel-inner relative rotate-1 bg-[#1c1b1b] p-2">
-                <div className="relative overflow-hidden border-4 border-[#1c1b1b] bg-[#1e0a3c]">
-                  <img
-                    src="/oni-mask.png"
-                    alt="Oni mask prize artifact"
-                    className="aspect-[4/3] w-full object-cover contrast-115"
-                  />
-                  <div className="flex items-center justify-between border-t-4 border-[#1c1b1b] bg-[#fcf8f8] px-4 py-2 text-[#1c1b1b]">
-                    <span className="font-label-caps text-xs uppercase tracking-widest">
-                      ARTIFACT // ONI MASK
-                    </span>
-                    <span className="font-headline text-sm uppercase tracking-wider text-[#d91f26]">
-                      鬼 · 01
-                    </span>
-                  </div>
-                </div>
-              </div>
+              <PrizeWheel />
             </div>
           )}
 
@@ -137,7 +122,7 @@ export function PrizesVault({ compact = false }: PrizesVaultProps) {
                 href="/prizes"
                 className="inline-flex items-center gap-2 border-4 border-[#1c1b1b] bg-[#fec32b] px-5 py-3 font-headline text-base uppercase tracking-wider text-[#1c1b1b] shadow-[6px_6px_0_0_#1c1b1b] transition-all hover:translate-x-1 hover:translate-y-1 hover:shadow-none"
               >
-                <span>INSPECT PRIZE VAULT</span>
+                <span>SPIN PRIZE WHEEL</span>
                 <ArrowUpRight className="size-4" aria-hidden="true" />
               </Link>
             </div>
